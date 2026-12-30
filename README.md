@@ -18,7 +18,7 @@
 ### 만든 것
 
 - **[봄](https://github.com/heezzing/bom)** 할루시네이션을 잡아내고 고치는 사내 AI 에이전트 플랫폼 · 졸업 프로젝트(개인)
-- **[DOJANG](https://github.com/heezzing/dojang)** 유학생 AI 행정비서 · AI 채팅과 규정 검색 담당 · 국민 AI 빌더 챌린지 2026 **대상** · 5인 팀
+- **[DOJANG](https://github.com/heezzing/dojang)** 유학생 AI 행정비서 · AI 채팅과 규정 검색 담당 · 국민대 AI 빌더 챌린지 2026 **대상** · 5인 팀
 
 ### 찾아서 고친 것
 
