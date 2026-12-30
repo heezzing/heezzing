@@ -41,6 +41,13 @@
 </tr>
 </table>
 
+### 2026년 상반기에 만든 것
+
+- **[운동 추천 서비스](https://github.com/heezzing/Hz-Exercise-Bot)** 설문으로 맞는 운동을 추천 · `RAG` `FastAPI` · 4월
+- **[시설 검색 MCP 서버](https://github.com/heezzing/workout-facility-search-mcp)** 지역과 종목으로 주변 운동 시설을 검색 · `MCP` · 5월
+- **[AI 논문 리뷰 메일](https://github.com/heezzing/Today_research_paper)** 논문을 모아 리뷰를 메일로 보내는 자동화 · `GitHub Actions` · 4월
+- **[영상 장면 설명 앱](https://github.com/heezzing/lec02_vc-visoin)** 브라우저 안에서 비전 언어 모델이 장면을 설명 · `WebGPU` · 3월
+
 ### 경력과 연구
 
 - **주식회사 모디엠** AI 엔지니어(비전) · 2023.01 – 2025.10 · 특허 4건(등록 1 · 공개 3)
